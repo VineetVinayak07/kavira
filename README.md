@@ -76,6 +76,6 @@ The URL and publishable key in `config.js` are meant to be public. Never put the
 
 ## Who did what
 
-Vineet Bahan Vinayak – Came up with the idea of Kavira and planned what the site should do and which pages it needs. Wrote and modified the HTML and JavaScript for the pages and made sure all files, scripts and styles link to each other correctly. Created the GitHub repository and uploaded the project. Set up the Supabase database and connected it to the site. AI assistance was used as a reference for the code and the Supabase setup, which are outside our syllabus, the code was then adapted and integrated by us.
+Vineet Bahan Vinayak: Came up with the idea of Kavira and planned what the site should do and which pages it needs. Wrote and modified the HTML and JavaScript for the pages and made sure all files, scripts and styles link to each other correctly. Created the GitHub repository and uploaded the project. Set up the Supabase database and connected it to the site. AI assistance was used as a reference for the code and the Supabase setup, which are outside our syllabus, the code was then adapted and integrated by us.
 
-Rawnak Raj – Designed the look of the website and wrote the CSS. Created the sample poet profiles and poems in the JSON file. Tested the code and the website page by page and recorded the results in the testing report. Deployed the project on Vercel.
+Rawnak Raj: Designed the look of the website and wrote the CSS. Created the sample poet profiles and poems in the JSON file. Tested the code and the website page by page and recorded the results in the testing report. Deployed the project on Vercel.
